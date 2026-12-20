@@ -5,6 +5,7 @@ import { handleScroll } from "./utils/functions";
 import Home from "./pages/Home";
 import Projects from "./pages/Projects";
 import Skills from "./pages/Skills";
+import Journey from "./pages/Journey";
 import Contact from "./pages/Contact";
 import SectionNavigationProvider from "./contexts/SectionNavigationContext";
 
@@ -37,6 +38,7 @@ const App = () => {
         <Home />
         <Projects />
         <Skills />
+        <Journey />
         <Contact />
         <Scroll section={activeSection} />
         <Footer />

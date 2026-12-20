@@ -163,5 +163,176 @@
   "contact_toast_error": "Failed to send message. Please try again.",
   "footer_role": "Tech Lead and Software Engineer",
   "footer_rights": "All rights reserved.",
-  "footer_contact": "Go to contact"
+  "footer_contact": "Go to contact",
+  "nav_journey": "Journey",
+  "journey_eyebrow": "Journey",
+  "journey_title_1": "Experience &",
+  "journey_title_2": "Education",
+  "journey_intro": "From technical support to engineering leadership: the places, roles and studies that shaped how I build software today.",
+  "journey_tab_experience": "Experience",
+  "journey_tab_education": "Education",
+  "journey_present": "Present",
+  "journey_now": "Now",
+  "journey_current": "Current",
+  "journey_in_progress": "In progress",
+  "journey_expected": "expected",
+  "journey_years_one": "{{count}} yr",
+  "journey_years_other": "{{count}} yrs",
+  "journey_months_one": "{{count}} mo",
+  "journey_months_other": "{{count}} mos",
+  "journey_roles_count_one": "{{count}} role",
+  "journey_roles_count_other": "{{count}} roles",
+  "journey_mode_hybrid": "Hybrid",
+  "journey_mode_remote": "Remote",
+  "journey_type_fulltime": "Full-time",
+  "journey_type_temporary": "Temporary",
+  "journey_type_freelance": "Freelance",
+  "journey_type_internship": "Internship",
+  "journey_type_bachelor": "Bachelor's degree",
+  "journey_type_program": "Professional program",
+  "journey_role_tech_lead": "Tech Lead",
+  "journey_role_mid": "Mid-level Software Engineer",
+  "journey_role_junior": "Junior Software Engineer",
+  "journey_role_fullstack_engineer": "Full Stack Software Engineer",
+  "journey_role_fullstack_developer": "Full Stack Software Developer",
+  "journey_role_support_intern": "Technical Support Intern",
+  "journey_role_information_systems": "Information Systems",
+  "journey_role_fullstack_program": "Full Stack Software Development",
+  "journey_desc_obvia_lead": "I lead engineering at Obvia, combining architecture, hands-on development and business strategy. Leading Central Obvia and the app rebuild.",
+  "journey_desc_obvia_mid": "Promoted to mid-level, I took on more technical ownership and critical systems, most notably the rebuild of the financial platform and the authentication architecture.",
+  "journey_desc_obvia_junior": "Started by evolving the company's accounting, financial and operational systems, with a focus on quality engineering.",
+  "journey_desc_autonomia": "Re-architected and rebuilt Portal Autonomia, a white-label SaaS for managing, operating and automating AI agents.",
+  "journey_desc_aglets_dev": "Evolved a B2B e-commerce platform for manufacturers and distributors, from the front end to integrations.",
+  "journey_desc_aglets_intern": "My first step into tech: technical support for the B2B platform, learning corporate systems and sales processes.",
+  "journey_desc_puc": "Bachelor's degree focused on software engineering, computer science fundamentals and systems architecture.",
+  "journey_desc_rocketseat": "Hands-on program in the JavaScript and TypeScript ecosystem, focused on software engineering best practices.",
+  "journey_skill_leadership": "Technical leadership",
+  "journey_skill_architecture": "Software architecture",
+  "journey_skill_ai": "Applied AI",
+  "journey_skill_databases": "Databases",
+  "journey_skill_teamwork": "Teamwork",
+  "journey_skill_software_engineering": "Software engineering",
+  "journey_skill_soa": "SOA",
+  "journey_skill_system_design": "System design",
+  "journey_see_more": "See more",
+  "journey_see_less": "See less",
+  "journey_details_puc": {
+    "paragraphs": [
+      "Bachelor's degree in Information Systems at PUC Minas, focused on software engineering, computer science fundamentals, systems architecture and the strategic use of technology in business."
+    ],
+    "heading": "Main areas of study",
+    "items": [
+      "Software engineering and architecture.",
+      "Algorithms, data structures and object-oriented programming.",
+      "Database modeling and management.",
+      "Web, mobile and enterprise application development.",
+      "Computer networks, operating systems and distributed systems.",
+      "Information security, software quality and testing.",
+      "Artificial intelligence and data science.",
+      "Project management, business processes and IT governance."
+    ],
+    "outro": "This degree complements my work as a Tech Lead and Software Engineer, connecting computing fundamentals, engineering practices and strategic vision to solving real problems."
+  },
+  "journey_details_rocketseat": {
+    "paragraphs": [
+      "Professional program in full stack software development, with a deep dive into the JavaScript and TypeScript ecosystem and software engineering best practices."
+    ],
+    "heading": "Main areas covered",
+    "items": [
+      "Front-end development with React.js and Next.js.",
+      "Mobile development with React Native.",
+      "Back-end development with Node.js and TypeScript.",
+      "Building and integrating REST APIs.",
+      "Application architecture and code organization.",
+      "SOLID, Clean Code and Design Patterns.",
+      "Data modeling and database integration.",
+      "Authentication, authorization and application security.",
+      "Version control with Git and GitHub.",
+      "Performance, scalability and maintainability."
+    ],
+    "outro": "A project-driven program that strengthened my technical skills and the use of modern technologies to build digital products."
+  },
+  "journey_details_obvia_lead": {
+    "paragraphs": [
+      "Responsible for Obvia's technical leadership and technology direction, combining technology management, software architecture, hands-on development and business strategy."
+    ],
+    "heading": "Key deliverables and responsibilities",
+    "items": [
+      "Complete rebuild of Obvia's mobile app, including a modernized architecture, a new visual identity, improved user experience and evolved features in React Native.",
+      "Created and built Central Obvia, the first customer web portal, expanding digital channels for support, self-service and sign-ups, with strong customer adoption.",
+      "Built a multichannel notification system over WhatsApp, email and push notifications, modernizing customer communication.",
+      "Leading the development team, setting priorities, engineering standards, architectural direction and technology decisions.",
+      "Architecture and management of AWS infrastructure (Lambda, ECS, Fargate, EC2, SQS, S3, API Gateway, ECR and CloudWatch).",
+      "Building distributed systems, serverless and event-driven architectures, microservices, messaging and asynchronous processing.",
+      "Created and rolled out the company's CI/CD, automating build and deploy with DevOps practices, IaC (Terraform), observability and resilience.",
+      "Building artificial intelligence solutions, intelligent agents, LLM integrations and automations with n8n and RPA.",
+      "Managing the technology budget, vendors, software licensing and computing resources, applying FinOps and cost optimization practices.",
+      "Bringing technology solutions in-house, reducing dependency on external vendors, modernizing systems and supporting critical environments."
+    ],
+    "outro": "I drive the company's technology transformation, positioning software engineering as a strategic pillar for innovation, operational efficiency, customer experience and sustainable growth."
+  },
+  "journey_details_obvia_mid": {
+    "paragraphs": [
+      "After being promoted to Mid-level Software Engineer, I took on greater technical autonomy and ownership of Obvia's critical systems, most notably the rebuild of the financial platform and the authentication architecture."
+    ],
+    "heading": "Key deliverables and responsibilities",
+    "items": [
+      "Complete refactor of the legacy financial system, modernizing its architecture, business rules and processing flows.",
+      "Rebuilt automatic billing, charge issuing and payment update mechanisms, fixing recurring issues that affected financial operations and customer experience.",
+      "Built new structures for asynchronous processing and payment synchronization, increasing the reliability of financial data and reducing the risk of incorrect charges and system inconsistencies.",
+      "Complete rebuild of the authentication system, adopting Amazon Cognito as a managed identity service and centralizing login, sign-up, recovery and password change flows, with a focus on security, scalability and reliability.",
+      "Evolved integrations with payment gateways and external APIs, improving communication between internal systems and financial platforms.",
+      "Built solutions with React, Node.js, PostgreSQL and AWS, focused on software architecture, messaging and asynchronous processing.",
+      "Modernized critical components, reduced technical debt, supported production environments and resolved incidents."
+    ],
+    "outro": "In this period I consolidated my work in software architecture, application security, distributed systems and technical decision making, contributing directly to the company's reliability and technology evolution."
+  },
+  "journey_details_obvia_junior": {
+    "paragraphs": [
+      "I started at Obvia developing and evolving the corporate systems behind the company's accounting, financial and operational management, focused on software engineering, process automation and systems integration."
+    ],
+    "heading": "Key deliverables and responsibilities",
+    "items": [
+      "Full stack development of corporate applications with React, JavaScript, Node.js, Sequelize and PostgreSQL, delivering new features, business rules and improvements to existing systems.",
+      "Built and deployed Robotic Process Automation (RPA) solutions for autonomous customer base management, automatically updating status based on financial standing, including delinquency and reactivation after payment.",
+      "Automated operational routines previously done by hand, reducing human intervention, rework and inconsistencies in customer base management.",
+      "Led the payment gateway migration from Iugu to Asaas, adapting APIs, integrations, business rules and financial flows.",
+      "Built integrations with REST APIs and external services, including eNotas, InfoSimples and financial and accounting service platforms.",
+      "Built and maintained APIs, worked with relational databases, fixed bugs and refactored existing components.",
+      "Gathered operational needs and delivered technology solutions to improve internal process efficiency and customer experience."
+    ],
+    "outro": "In this period I consolidated my experience in full stack development, systems integration, automation and software engineering, taking on increasingly complex responsibilities and contributing directly to the company's technology evolution."
+  },
+  "journey_details_autonomia": {
+    "paragraphs": [
+      "Responsible for the architectural redesign and rebuild of Portal Autonomia, a white-label SaaS platform for managing, operating and automating artificial intelligence agents.",
+      "I led the new platform end to end, from defining the software architecture and cloud infrastructure to building the applications, configuring environments and shipping to production."
+    ],
+    "heading": "Key deliverables and responsibilities",
+    "items": [
+      "Rebuilt the existing platform, modernizing its architecture with a new technology foundation focused on scalability, security and maintainability.",
+      "Designed and implemented a serverless architecture on AWS, using AWS Lambda to structure back-end services and features.",
+      "Full stack development of the SaaS platform, covering conversation management, campaigns, projects, analytics dashboards and per-client controls.",
+      "Implemented a white-label solution, allowing the platform to be customized for different companies and operations.",
+      "Set up staging and production environments with their own databases, for a safer and more reliable development cycle.",
+      "Built integrations and features for managing and operating artificial intelligence agents."
+    ],
+    "outro": "I ran the project independently, covering architecture decisions, development, infrastructure and deployment. The new platform was delivered and remains in production, supporting the company's and its clients' operations."
+  },
+  "journey_details_aglets_dev": {
+    "paragraphs": [
+      "After moving from technical support into software development, I worked on evolving a B2B e-commerce platform for manufacturers, distributors and wholesale companies.",
+      "I worked across the full stack, delivering new features and improvements to both the platform's ERP portal and its API, helping digitize and optimize customers' sales and operational processes.",
+      "My work included solutions for sales management, commercial operations and management of independent sales representatives, improving user experience and business process efficiency.",
+      "I used technologies such as Vue.js, JavaScript, PHP, Laravel, Axios and PostgreSQL, working on interfaces, REST APIs, application integration and relational databases."
+    ],
+    "outro": "This experience consolidated my foundation in full stack development and software engineering, giving me a broad view of building and evolving digital products for the B2B market by connecting business needs to technology solutions."
+  },
+  "journey_details_aglets_intern": {
+    "paragraphs": [
+      "I started my career in technology in technical support for a B2B e-commerce platform, learning about corporate systems, sales processes and user needs.",
+      "During this period I built knowledge in databases, technical troubleshooting, how applications work and business processes, laying an important foundation for my growth in software engineering."
+    ],
+    "outro": "After about three months, I moved internally to the software development team, working directly on building and evolving the company's technology solutions."
+  }
 }

@@ -156,7 +156,7 @@ const Contact = () => {
         viewport={{ once: true, amount: 0.3 }}
       >
         <motion.span variants={itemVariants} className="w-fit font-mono text-xs uppercase tracking-[0.3em] text-brand">
-          04 · {t("contact_eyebrow")}
+          05 · {t("contact_eyebrow")}
         </motion.span>
         <motion.h1 variants={itemVariants} className="flex flex-wrap items-center gap-2 text-3xl font-bold md:text-5xl">
           <span>{t("contact_title_contact")}</span>

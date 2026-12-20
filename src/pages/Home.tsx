@@ -27,6 +27,27 @@ const avatarVariants = {
   show: { opacity: 1, scale: 1, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } },
 };
 
+const HeroAvatar = ({ className }: { className: string }) => (
+  <motion.div className={`relative aspect-square ${className}`} variants={avatarVariants}>
+    <div className="absolute inset-[8%] rounded-full bg-linear-135 from-hero via-hero-2 to-hero-3 opacity-25 blur-3xl" />
+    <motion.div
+      className="absolute inset-[6%] rounded-full border border-dashed border-hero/40"
+      animate={{ rotate: 360 }}
+      transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
+    >
+      <span className="absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-hero shadow-[0_0_12px_var(--hero)]" />
+    </motion.div>
+    <div className="absolute inset-[14%] rounded-full border border-hero/20 bg-hero/5" />
+    <motion.img
+      src={memoji}
+      alt="Matheus Amaral"
+      className="relative z-10 size-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.35)]"
+      animate={{ y: [0, -10, 0] }}
+      transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+    />
+  </motion.div>
+);
+
 const Home = () => {
   const { t } = useTranslation();
   const navigate = useSectionNavigation();
@@ -34,7 +55,7 @@ const Home = () => {
   return (
     <motion.section
       id="home"
-      className="relative isolate grid h-screen items-center gap-10 pt-16 lg:grid-cols-[1.35fr_1fr]"
+      className="relative isolate grid min-h-screen items-center gap-10 pt-16 lg:grid-cols-[1.35fr_1fr]"
       variants={containerVariants}
       initial="hidden"
       whileInView="show"
@@ -43,12 +64,9 @@ const Home = () => {
       <HeroBackground />
 
       <div className="flex flex-col gap-6">
-        <motion.div className="flex items-center gap-3" variants={itemVariants}>
-          <img
-            src={memoji}
-            alt=""
-            className="size-12 rounded-full bg-hero/10 ring-2 ring-hero/40 object-cover object-top lg:hidden"
-          />
+        <HeroAvatar className="-mb-2 size-36 sm:size-48 md:size-60 lg:hidden" />
+
+        <motion.div className="flex items-center" variants={itemVariants}>
           <span className="inline-flex items-center gap-2 rounded-full border border-hero/30 bg-hero/10 px-3 py-1.5 backdrop-blur-sm">
             <span className="relative flex size-2.5">
               <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-500 opacity-75" />
@@ -97,27 +115,7 @@ const Home = () => {
         </motion.div>
       </div>
 
-      <motion.div
-        className="relative hidden aspect-square w-full max-w-sm justify-self-center lg:block"
-        variants={avatarVariants}
-      >
-        <div className="absolute inset-[8%] rounded-full bg-linear-135 from-hero via-hero-2 to-hero-3 opacity-25 blur-3xl" />
-        <motion.div
-          className="absolute inset-[6%] rounded-full border border-dashed border-hero/40"
-          animate={{ rotate: 360 }}
-          transition={{ duration: 40, repeat: Infinity, ease: "linear" }}
-        >
-          <span className="absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-hero shadow-[0_0_12px_var(--hero)]" />
-        </motion.div>
-        <div className="absolute inset-[14%] rounded-full border border-hero/20 bg-hero/5" />
-        <motion.img
-          src={memoji}
-          alt="Matheus Amaral"
-          className="relative z-10 size-full object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.35)]"
-          animate={{ y: [0, -10, 0] }}
-          transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-        />
-      </motion.div>
+      <HeroAvatar className="hidden w-full max-w-sm justify-self-center lg:block" />
     </motion.section>
   );
 };

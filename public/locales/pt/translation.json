@@ -163,5 +163,176 @@
   "contact_toast_error": "Não foi possível enviar a mensagem. Por favor, tente novamente.",
   "footer_role": "Tech Lead e Engenheiro de Software",
   "footer_rights": "Todos os direitos reservados.",
-  "footer_contact": "Ir para contato"
+  "footer_contact": "Ir para contato",
+  "nav_journey": "Trajetória",
+  "journey_eyebrow": "Trajetória",
+  "journey_title_1": "Experiência &",
+  "journey_title_2": "Formação",
+  "journey_intro": "Do suporte técnico à liderança de engenharia: os lugares, os papéis e os estudos que moldaram a forma como construo software hoje.",
+  "journey_tab_experience": "Experiência",
+  "journey_tab_education": "Formação",
+  "journey_present": "Atual",
+  "journey_now": "Hoje",
+  "journey_current": "Atual",
+  "journey_in_progress": "Em andamento",
+  "journey_expected": "previsão",
+  "journey_years_one": "{{count}} ano",
+  "journey_years_other": "{{count}} anos",
+  "journey_months_one": "{{count}} mês",
+  "journey_months_other": "{{count}} meses",
+  "journey_roles_count_one": "{{count}} cargo",
+  "journey_roles_count_other": "{{count}} cargos",
+  "journey_mode_hybrid": "Híbrido",
+  "journey_mode_remote": "Remoto",
+  "journey_type_fulltime": "Tempo integral",
+  "journey_type_temporary": "Temporário",
+  "journey_type_freelance": "Freelance",
+  "journey_type_internship": "Estágio",
+  "journey_type_bachelor": "Bacharelado",
+  "journey_type_program": "Formação profissional",
+  "journey_role_tech_lead": "Líder Técnico",
+  "journey_role_mid": "Engenheiro de Software Pleno",
+  "journey_role_junior": "Engenheiro de Software Júnior",
+  "journey_role_fullstack_engineer": "Engenheiro de Software Full Stack",
+  "journey_role_fullstack_developer": "Desenvolvedor de Software Full Stack",
+  "journey_role_support_intern": "Estagiário de Suporte Técnico",
+  "journey_role_information_systems": "Sistemas de Informação",
+  "journey_role_fullstack_program": "Desenvolvimento de Software Full Stack",
+  "journey_desc_obvia_lead": "Lidero a engenharia da Obvia unindo arquitetura, desenvolvimento hands-on e estratégia de negócio. À frente da Central Obvia e da reestruturação do app.",
+  "journey_desc_obvia_mid": "Promovido a pleno, assumi mais autonomia técnica e sistemas críticos, com destaque para a reestruturação da plataforma financeira e da arquitetura de autenticação.",
+  "journey_desc_obvia_junior": "Comecei evoluindo os sistemas contábeis, financeiros e operacionais da empresa, com foco em engenharia de qualidade.",
+  "journey_desc_autonomia": "Reestruturei a arquitetura e reconstruí o Portal Autonomia, um SaaS white-label para gestão, operação e automação de agentes de IA.",
+  "journey_desc_aglets_dev": "Evoluí uma plataforma de e-commerce B2B voltada a indústrias e distribuidoras, do front-end às integrações.",
+  "journey_desc_aglets_intern": "Meu primeiro passo em tecnologia: suporte técnico da plataforma B2B, aprendendo sistemas corporativos e processos comerciais.",
+  "journey_desc_puc": "Bacharelado com foco em engenharia de software, fundamentos da computação e arquitetura de sistemas.",
+  "journey_desc_rocketseat": "Formação prática no ecossistema JavaScript e TypeScript, com foco em boas práticas de engenharia de software.",
+  "journey_skill_leadership": "Liderança técnica",
+  "journey_skill_architecture": "Arquitetura de software",
+  "journey_skill_ai": "IA aplicada",
+  "journey_skill_databases": "Banco de dados",
+  "journey_skill_teamwork": "Trabalho em equipe",
+  "journey_skill_software_engineering": "Engenharia de software",
+  "journey_skill_soa": "SOA",
+  "journey_skill_system_design": "Design de sistemas",
+  "journey_see_more": "Ver mais",
+  "journey_see_less": "Ver menos",
+  "journey_details_puc": {
+    "paragraphs": [
+      "Bacharelado em Sistemas de Informação pela PUC Minas, com formação voltada à engenharia de software, fundamentos da computação, arquitetura de sistemas e aplicação estratégica da tecnologia aos negócios."
+    ],
+    "heading": "Principais áreas de estudo",
+    "items": [
+      "Engenharia e arquitetura de software.",
+      "Algoritmos, estruturas de dados e programação orientada a objetos.",
+      "Modelagem e gerenciamento de bancos de dados.",
+      "Desenvolvimento de aplicações web, mobile e sistemas corporativos.",
+      "Redes de computadores, sistemas operacionais e sistemas distribuídos.",
+      "Segurança da informação, qualidade e testes de software.",
+      "Inteligência artificial e ciência de dados.",
+      "Gestão de projetos, processos de negócio e governança de TI."
+    ],
+    "outro": "A formação acadêmica complementa minha atuação como Tech Lead e Engenheiro de Software, conectando fundamentos computacionais, práticas de engenharia e visão estratégica à resolução de problemas reais."
+  },
+  "journey_details_rocketseat": {
+    "paragraphs": [
+      "Formação profissional em desenvolvimento de software full stack, com aprofundamento no ecossistema JavaScript e TypeScript e aplicação de boas práticas de engenharia de software."
+    ],
+    "heading": "Principais áreas de formação",
+    "items": [
+      "Desenvolvimento front-end com React.js e Next.js.",
+      "Desenvolvimento mobile com React Native.",
+      "Desenvolvimento back-end com Node.js e TypeScript.",
+      "Construção e integração de APIs REST.",
+      "Arquitetura de aplicações e organização de código.",
+      "SOLID, Clean Code e Design Patterns.",
+      "Modelagem de dados e integração com bancos de dados.",
+      "Autenticação, autorização e segurança de aplicações.",
+      "Versionamento de código com Git e GitHub.",
+      "Performance, escalabilidade e manutenibilidade."
+    ],
+    "outro": "Formação orientada ao desenvolvimento de projetos práticos, fortalecendo minhas competências técnicas e a aplicação de tecnologias modernas na construção de produtos digitais."
+  },
+  "journey_details_obvia_lead": {
+    "paragraphs": [
+      "Responsável pela liderança técnica e pelo direcionamento tecnológico da Obvia, combinando gestão de tecnologia, arquitetura de software, desenvolvimento hands-on e estratégia de negócio."
+    ],
+    "heading": "Principais entregas e responsabilidades",
+    "items": [
+      "Reestruturação completa do aplicativo mobile da Obvia, incluindo modernização da arquitetura, reformulação da identidade visual, experiência do usuário e evolução das funcionalidades em React Native.",
+      "Criação e desenvolvimento da Central Obvia, primeiro portal web do cliente, ampliando os canais digitais de atendimento, autosserviço e contratação, com ampla aceitação pelos clientes.",
+      "Desenvolvimento de um sistema multicanal de notificações via WhatsApp, e-mail e Push Notifications, modernizando a comunicação com os clientes.",
+      "Liderança da equipe de desenvolvimento, definição de prioridades, padrões de engenharia, direcionamento arquitetural e decisões tecnológicas.",
+      "Arquitetura e gestão de infraestrutura AWS (Lambda, ECS, Fargate, EC2, SQS, S3, API Gateway, ECR e CloudWatch).",
+      "Desenvolvimento de sistemas distribuídos, arquiteturas serverless e orientadas a eventos, microsserviços, mensageria e processamento assíncrono.",
+      "Criação e implantação do CI/CD da empresa, automatizando build e deploy, com práticas de DevOps, IaC (Terraform), observabilidade e resiliência.",
+      "Desenvolvimento de soluções de inteligência artificial, agentes inteligentes, integrações com LLMs e automações utilizando n8n e RPA.",
+      "Gestão do orçamento de tecnologia, fornecedores, licenciamento de software e recursos computacionais, aplicando práticas de FinOps e otimização de custos.",
+      "Internalização de soluções tecnológicas, redução da dependência de fornecedores externos, modernização de sistemas e sustentação de ambientes críticos."
+    ],
+    "outro": "Atuo na transformação tecnológica da empresa, posicionando a engenharia de software como um pilar estratégico para inovação, eficiência operacional, experiência do cliente e crescimento sustentável."
+  },
+  "journey_details_obvia_mid": {
+    "paragraphs": [
+      "Após minha promoção a Engenheiro de Software Pleno, assumi maior autonomia técnica e responsabilidade sobre sistemas críticos da Obvia, com destaque para a reestruturação da plataforma financeira e da arquitetura de autenticação."
+    ],
+    "heading": "Principais entregas e responsabilidades",
+    "items": [
+      "Refatoração completa do sistema financeiro legado, modernizando sua arquitetura, regras de negócio e fluxos de processamento.",
+      "Reestruturação dos mecanismos de faturamento automático, emissão de cobranças e atualização de pagamentos, solucionando problemas recorrentes que impactavam a operação financeira e a experiência dos clientes.",
+      "Desenvolvimento de novas estruturas para processamento assíncrono e sincronização de pagamentos, aumentando a confiabilidade das informações financeiras e reduzindo o risco de cobranças indevidas e inconsistências sistêmicas.",
+      "Reestruturação completa do sistema de autenticação, implementando Amazon Cognito como serviço gerenciado de identidade, centralizando os fluxos de login, cadastro, recuperação e alteração de senhas, com foco em segurança, escalabilidade e confiabilidade.",
+      "Evolução das integrações com gateways de pagamento e APIs externas, aprimorando a comunicação entre sistemas internos e plataformas financeiras.",
+      "Desenvolvimento de soluções utilizando React, Node.js, PostgreSQL e AWS, com foco em arquitetura de software, mensageria e processamento assíncrono.",
+      "Modernização de componentes críticos, redução da dívida técnica, sustentação de ambientes produtivos e resolução de incidentes."
+    ],
+    "outro": "Nesse período, consolidei minha atuação em arquitetura de software, segurança de aplicações, sistemas distribuídos e tomada de decisões técnicas, contribuindo diretamente para a confiabilidade e evolução tecnológica da empresa."
+  },
+  "journey_details_obvia_junior": {
+    "paragraphs": [
+      "Iniciei minha trajetória na Obvia atuando no desenvolvimento e evolução dos sistemas corporativos responsáveis pela gestão contábil, financeira e operacional da empresa, com foco em engenharia de software, automação de processos e integração de sistemas."
+    ],
+    "heading": "Principais entregas e responsabilidades",
+    "items": [
+      "Desenvolvimento full stack de aplicações corporativas utilizando React, JavaScript, Node.js, Sequelize e PostgreSQL, implementando novas funcionalidades, regras de negócio e melhorias nos sistemas existentes.",
+      "Desenvolvimento e implementação de soluções de Robotic Process Automation (RPA) para gestão autônoma da base de clientes, automatizando a atualização de status conforme a situação financeira, incluindo inadimplência e reativação após a regularização de pagamentos.",
+      "Automatização de rotinas operacionais anteriormente executadas de forma manual, reduzindo a necessidade de intervenção humana, retrabalho e inconsistências na gestão da base de clientes.",
+      "Condução da migração do gateway de pagamentos da Iugu para o Asaas, envolvendo a adaptação de APIs, integrações, regras de negócio e fluxos financeiros da aplicação.",
+      "Desenvolvimento de integrações com APIs REST e serviços externos, incluindo eNotas, InfoSimples e plataformas de serviços financeiros e contábeis.",
+      "Desenvolvimento e manutenção de APIs, manipulação de bancos de dados relacionais, correção de bugs e refatoração de componentes existentes.",
+      "Levantamento de necessidades operacionais e implementação de soluções tecnológicas voltadas à eficiência dos processos internos e à experiência dos clientes."
+    ],
+    "outro": "Nesse período, consolidei minha experiência em desenvolvimento full stack, integração de sistemas, automação e engenharia de software, assumindo responsabilidades progressivamente mais complexas e contribuindo diretamente para a evolução tecnológica da empresa."
+  },
+  "journey_details_autonomia": {
+    "paragraphs": [
+      "Responsável pela reestruturação arquitetural e reconstrução do Portal Autonomia, uma plataforma SaaS white-label voltada à gestão, operação e automação de agentes de inteligência artificial.",
+      "Conduzi o desenvolvimento de ponta a ponta da nova plataforma, desde a definição da arquitetura de software e infraestrutura em nuvem até a implementação das aplicações, configuração dos ambientes e disponibilização em produção."
+    ],
+    "heading": "Principais entregas e responsabilidades",
+    "items": [
+      "Reconstrução da plataforma existente, modernizando sua arquitetura e desenvolvendo uma nova base tecnológica com foco em escalabilidade, segurança e manutenibilidade.",
+      "Definição e implementação de uma arquitetura serverless na AWS, utilizando AWS Lambda para estruturar os serviços e as funcionalidades do back-end.",
+      "Desenvolvimento full stack da plataforma SaaS, contemplando gestão de conversas, campanhas, projetos, dashboards analíticos e controles individualizados por cliente.",
+      "Implementação de uma solução white-label, permitindo a personalização da plataforma para diferentes empresas e operações.",
+      "Estruturação dos ambientes de homologação e produção, incluindo suas respectivas bases de dados, visando maior segurança e confiabilidade no ciclo de desenvolvimento.",
+      "Desenvolvimento de integrações e funcionalidades voltadas à gestão e operação de agentes de inteligência artificial."
+    ],
+    "outro": "O projeto foi conduzido de forma independente, abrangendo decisões arquiteturais, desenvolvimento, infraestrutura e implantação. Como resultado, a nova plataforma foi entregue e permanece em operação em ambiente produtivo, sustentando as operações da empresa e de seus clientes."
+  },
+  "journey_details_aglets_dev": {
+    "paragraphs": [
+      "Após minha transição da área de suporte técnico para o desenvolvimento de software, passei a atuar na evolução de uma plataforma de e-commerce B2B direcionada a indústrias, distribuidoras e empresas do setor atacadista.",
+      "Atuei no desenvolvimento full stack, implementando novas funcionalidades e melhorias tanto no portal ERP quanto na API da plataforma, contribuindo para a digitalização e otimização dos processos comerciais e operacionais dos clientes.",
+      "Minha atuação envolveu o desenvolvimento de soluções voltadas à gestão de vendas, operações comerciais e gerenciamento de representantes comerciais independentes, buscando aprimorar a experiência dos usuários e a eficiência dos processos de negócio.",
+      "Utilizei tecnologias como Vue.js, JavaScript, PHP, Laravel, Axios e PostgreSQL, trabalhando com desenvolvimento de interfaces, APIs REST, integração entre aplicações e bancos de dados relacionais."
+    ],
+    "outro": "Essa experiência consolidou minha formação em desenvolvimento full stack e engenharia de software, proporcionando uma visão abrangente sobre a construção e evolução de produtos digitais voltados ao mercado B2B, conectando necessidades de negócio a soluções tecnológicas."
+  },
+  "journey_details_aglets_intern": {
+    "paragraphs": [
+      "Iniciei minha trajetória profissional na área de tecnologia atuando no suporte técnico de uma plataforma de e-commerce B2B, adquirindo conhecimento sobre sistemas corporativos, processos comerciais e necessidades dos usuários.",
+      "Durante esse período, desenvolvi conhecimentos em bancos de dados, análise de problemas técnicos, funcionamento de aplicações e processos de negócio, construindo uma base importante para minha evolução na área de engenharia de software."
+    ],
+    "outro": "Após aproximadamente três meses, realizei a transição interna para a equipe de desenvolvimento de software, passando a atuar diretamente na implementação e evolução das soluções tecnológicas da empresa."
+  }
 }

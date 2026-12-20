@@ -5,6 +5,7 @@ import { ISidebar } from "./ISidebar";
 import { IHeader } from "./IHeader";
 import { IProject, IProjectImage, IProjectTechnology, ProjectCategory, ProjectVisual } from "./IProject";
 import { ISkill, ISkillArea, ISkillGroup } from "./ISkill";
+import { IJourneyDetails, IJourneyEntry, IJourneyRole, JourneyKind } from "./IJourney";
 
 export type {
   IThemeContext,
@@ -21,4 +22,8 @@ export type {
   ISkill,
   ISkillArea,
   ISkillGroup,
+  IJourneyDetails,
+  IJourneyEntry,
+  IJourneyRole,
+  JourneyKind,
 };

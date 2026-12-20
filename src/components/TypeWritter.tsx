@@ -42,7 +42,7 @@ const TypeWritter = ({
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ delay: 0.3, duration: 0.6, ease: "easeOut" }}
-      className="w-full font-semibold text-[1.625rem] sm:text-3xl md:text-4xl xl:text-5xl leading-tight"
+      className="w-full font-semibold text-[1.625rem] sm:text-3xl md:text-5xl lg:text-4xl xl:text-5xl leading-tight"
     >
       {prefix}
       <span className="inline-grid align-bottom font-bold whitespace-nowrap">
