@@ -5,6 +5,7 @@ import { projects } from "../data";
 import { IProject, ProjectCategory } from "../interfaces";
 import ProjectCard from "../components/projects/ProjectCard";
 import ProjectModal from "../components/projects/ProjectModal";
+import { useMediaQuery } from "../hooks";
 
 type Filter = "all" | ProjectCategory;
 
@@ -27,8 +28,9 @@ const Projects = () => {
   const closeModal = useCallback(() => setSelected(null), []);
 
   const visible = projects.filter((project) => filter === "all" || project.category === filter);
-  const featured = visible.filter((project) => project.featured);
-  const others = visible.filter((project) => !project.featured);
+  const isLarge = useMediaQuery("(min-width: 1024px)");
+  const featured = isLarge ? visible.filter((project) => project.featured) : [];
+  const others = visible.filter((project) => !featured.includes(project));
 
   const count = (value: Filter) =>
     value === "all" ? projects.length : projects.filter((project) => project.category === value).length;
@@ -106,7 +108,7 @@ const Projects = () => {
           <motion.div layout className="grid gap-6 md:grid-cols-2">
             <AnimatePresence mode="popLayout">
               {others.map((project) => (
-                <ProjectCard key={project.id} project={project} onOpen={setSelected} />
+                <ProjectCard key={project.id} project={project} featured={project.featured} onOpen={setSelected} />
               ))}
             </AnimatePresence>
           </motion.div>

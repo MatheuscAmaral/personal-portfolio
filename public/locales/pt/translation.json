@@ -160,5 +160,8 @@
   "contact_label_message": "Mensagem",
   "contact_placeholder_message": "Conte um pouco sobre o seu projeto, vaga ou ideia...",
   "contact_button_send": "Enviar",
-  "contact_toast_error": "Não foi possível enviar a mensagem. Por favor, tente novamente."
+  "contact_toast_error": "Não foi possível enviar a mensagem. Por favor, tente novamente.",
+  "footer_role": "Tech Lead e Engenheiro de Software",
+  "footer_rights": "Todos os direitos reservados.",
+  "footer_contact": "Ir para contato"
 }

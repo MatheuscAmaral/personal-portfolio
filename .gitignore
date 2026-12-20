@@ -25,3 +25,4 @@ dist-ssr
 .env
 .vercel
 .deploy.ssh
+.image-originals

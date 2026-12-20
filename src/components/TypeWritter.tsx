@@ -9,7 +9,9 @@ const TypeWritter = ({
   deletingSpeed = 100,
   pauseDuration = 2000,
 }: ITypeWritter) => {
-  const [prefix, suffix] = template.split("{word}");
+  const [prefix, suffix = ""] = template.split("{word}");
+  const glued = suffix.match(/^\S*/)?.[0] ?? "";
+  const rest = suffix.slice(glued.length);
   const [wordIndex, setWordIndex] = useState(0);
   const [displayWord, setDisplayWord] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -47,7 +49,7 @@ const TypeWritter = ({
         {words.map((word) => (
           <span key={word} aria-hidden className="invisible col-start-1 row-start-1 pr-1">
             {word}
-            {suffix}
+            {glued}
           </span>
         ))}
         <span className="col-start-1 row-start-1">
@@ -61,9 +63,10 @@ const TypeWritter = ({
               transition={{ repeat: Infinity, duration: 1 }}
             />
           </span>
-          <span className="font-semibold">{suffix}</span>
+          <span className="font-semibold">{glued}</span>
         </span>
       </span>
+      {rest}
     </motion.h1>
   );
 };

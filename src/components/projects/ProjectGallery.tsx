@@ -74,14 +74,14 @@ const ProjectGallery = ({ images, title, autoPlay = true, fill = false }: Projec
 
       {images.length > 1 && (
         <div className="flex min-w-0 items-center justify-between gap-4">
-          <div className="flex shrink-0 gap-2">
+          <div className="flex min-w-0 gap-2">
             {images.map((image, i) => (
               <button
                 key={image.src}
                 type="button"
                 onClick={() => setIndex(i)}
                 aria-label={t(image.captionKey)}
-                className={`relative h-10 w-16 overflow-hidden rounded-md border transition-all ${
+                className={`relative aspect-[8/5] w-16 min-w-0 shrink overflow-hidden rounded-md border transition-all ${
                   i === index ? "border-brand ring-2 ring-brand/30" : "border-border opacity-50 hover:opacity-100"
                 }`}
               >

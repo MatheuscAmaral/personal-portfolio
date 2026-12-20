@@ -9,7 +9,7 @@
   "theme_dark": "Dark",
   "language_label": "Language",
   "open_to_new_projects": "Open to New Projects",
-  "typewriter_template": "I build {word} digital products.",
+  "typewriter_template": "I build products that are {word}.",
   "typewriter_word_scalable": "scalable",
   "typewriter_word_secure": "secure",
   "typewriter_word_intelligent": "intelligent",
@@ -160,5 +160,8 @@
   "contact_label_message": "Message",
   "contact_placeholder_message": "Tell me a bit about your project, role or idea...",
   "contact_button_send": "Send",
-  "contact_toast_error": "Failed to send message. Please try again."
+  "contact_toast_error": "Failed to send message. Please try again.",
+  "footer_role": "Tech Lead and Software Engineer",
+  "footer_rights": "All rights reserved.",
+  "footer_contact": "Go to contact"
 }

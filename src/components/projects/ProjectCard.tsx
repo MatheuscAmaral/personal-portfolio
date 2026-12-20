@@ -5,6 +5,7 @@ import { TbArrowUpRight, TbCircleCheckFilled } from "react-icons/tb";
 import { IProject } from "../../interfaces";
 import ProjectMedia from "./ProjectMedia";
 import ProjectTitle from "./ProjectTitle";
+import { useMediaQuery } from "../../hooks";
 
 interface ProjectCardProps {
   project: IProject;
@@ -23,6 +24,8 @@ const trackSpotlight = (event: MouseEvent<HTMLElement>) => {
 const ProjectCard = ({ project, featured = false, reversed = false, onOpen, ref }: ProjectCardProps) => {
   const { t } = useTranslation();
   const highlights = t(project.highlightsKey, { returnObjects: true }) as string[];
+  const isLarge = useMediaQuery("(min-width: 1024px)");
+  const wide = featured && isLarge;
 
   return (
     <motion.article
@@ -34,8 +37,8 @@ const ProjectCard = ({ project, featured = false, reversed = false, onOpen, ref 
       transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
       onMouseMove={trackSpotlight}
       className={`group relative overflow-hidden rounded-2xl border border-border bg-card/40 p-5 backdrop-blur-sm transition-colors duration-300 hover:border-brand/40 md:p-7 ${
-        featured
-          ? `grid gap-8 lg:items-center ${reversed ? "lg:grid-cols-[1fr_1.25fr]" : "lg:grid-cols-[1.25fr_1fr]"}`
+        wide
+          ? `grid items-center gap-8 ${reversed ? "grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)]" : "grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)]"}`
           : "flex flex-col gap-6"
       }`}
     >
@@ -44,41 +47,41 @@ const ProjectCard = ({ project, featured = false, reversed = false, onOpen, ref 
         className="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(500px_circle_at_var(--x)_var(--y),rgba(var(--brand-rgb),0.10),transparent_60%)]"
       />
 
-      <div className={`relative ${reversed ? "lg:order-last" : ""} ${featured ? "" : "aspect-[6/5] shrink-0"}`}>
-        <ProjectMedia project={project} fill={!featured} />
+      <div className={`relative ${wide && reversed ? "order-last" : ""} ${wide ? "" : "aspect-[6/5] shrink-0"}`}>
+        <ProjectMedia project={project} fill={!wide} />
       </div>
 
       <div className="relative flex min-w-0 flex-1 flex-col gap-4 text-start">
-        <div className={`flex items-center gap-2 text-xs ${featured ? "flex-wrap" : "min-w-0"}`}>
+        <div className={`flex items-center gap-2 text-xs ${wide ? "flex-wrap" : "min-w-0"}`}>
           {featured && (
-            <span className="rounded-full bg-linear-135 from-brand via-brand-2 to-brand-3 px-2.5 py-1 font-semibold text-primary-foreground">
+            <span className="shrink-0 rounded-full bg-linear-135 from-brand via-brand-2 to-brand-3 px-2.5 py-1 font-semibold text-primary-foreground">
               {t("projects_featured")}
             </span>
           )}
           <span className="shrink-0 rounded-full border border-brand/30 bg-brand/10 px-2.5 py-1 font-semibold text-brand">
             {project.company}
           </span>
-          <span className={`text-muted-foreground ${featured ? "" : "truncate"}`}>
+          <span className={`text-muted-foreground ${wide ? "" : "truncate"}`}>
             {t(project.roleKey)} · {project.period}
           </span>
         </div>
 
         <div className="flex flex-col gap-1">
-          <h2 className={`font-bold ${featured ? "text-2xl md:text-3xl" : "truncate text-xl"}`}>
+          <h2 className={`font-bold ${wide ? "text-3xl" : "truncate text-xl"}`}>
             <ProjectTitle title={t(project.titleKey)} />
           </h2>
-          <p className={`text-sm font-medium text-brand ${featured ? "" : "truncate"}`}>{t(project.taglineKey)}</p>
+          <p className={`text-sm font-medium text-brand ${wide ? "" : "truncate"}`}>{t(project.taglineKey)}</p>
         </div>
 
-        <p className={`text-sm text-muted-foreground ${featured ? "" : "line-clamp-3 min-h-[3lh]"}`}>
+        <p className={`text-sm text-muted-foreground ${wide ? "" : "line-clamp-3 min-h-[3lh]"}`}>
           {t(project.descriptionKey)}
         </p>
 
         <ul className="flex flex-col gap-2">
-          {highlights.slice(0, featured ? 4 : 3).map((item) => (
+          {highlights.slice(0, wide ? 4 : 3).map((item) => (
             <li key={item} className="flex items-start gap-2 text-sm">
               <TbCircleCheckFilled className="mt-0.5 size-4 shrink-0 text-brand" />
-              <span className={featured ? "" : "line-clamp-1"}>{item}</span>
+              <span className={wide ? "" : "line-clamp-1"}>{item}</span>
             </li>
           ))}
         </ul>
