@@ -7,6 +7,7 @@ html {
 }
 
 body {
+  overflow-x: clip;
   margin: 0;
   padding: 0;
   font-size: 16px;
@@ -40,13 +41,25 @@ body.dark {
   -moz-osx-font-smoothing: grayscale;
   --font-sans: 'Poppins', sans-serif;
   --radius: 0.625rem;
+  --brand: #18181b;
+  --brand-2: #27272a;
+  --brand-3: #52525b;
+  --brand-rgb: 24, 24, 27;
+  --brand-2-rgb: 39, 39, 42;
+  --brand-3-rgb: 82, 82, 91;
+  --hero: #2563eb;
+  --hero-2: #3b82f6;
+  --hero-3: #60a5fa;
+  --hero-rgb: 37, 99, 235;
+  --hero-2-rgb: 59, 130, 246;
+  --hero-3-rgb: 96, 165, 250;
   --background: #FFFFFF;
   --foreground: oklch(0.145 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.656 0 0);
+  --primary: var(--brand);
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.95 0 0);
   --secondary-foreground: oklch(0.205 0 0);
@@ -57,7 +70,7 @@ body.dark {
   --destructive: oklch(0.577 0.245 27.325);
   --border: oklch(0.922 0 0);
   --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
+  --ring: var(--brand);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -78,6 +91,12 @@ body.dark {
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+  --color-brand: var(--brand);
+  --color-brand-2: var(--brand-2);
+  --color-brand-3: var(--brand-3);
+  --color-hero: var(--hero);
+  --color-hero-2: var(--hero-2);
+  --color-hero-3: var(--hero-3);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -112,6 +131,18 @@ body.dark {
 }
 
 .dark {
+  --brand: #fafafa;
+  --brand-2: #e4e4e7;
+  --brand-3: #a1a1aa;
+  --brand-rgb: 250, 250, 250;
+  --brand-2-rgb: 228, 228, 231;
+  --brand-3-rgb: 161, 161, 170;
+  --hero: #3b82f6;
+  --hero-2: #60a5fa;
+  --hero-3: #93c5fd;
+  --hero-rgb: 59, 130, 246;
+  --hero-2-rgb: 96, 165, 250;
+  --hero-3-rgb: 147, 197, 253;
   --background: #121212;
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
@@ -119,8 +150,8 @@ body.dark {
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.205 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.758 0 0);
-  --primary-foreground: oklch(0.205 0 0);
+  --primary: var(--brand);
+  --primary-foreground: #0a0a0a;
   --secondary: oklch(0.269 0 0);
   --secondary-foreground: oklch(0.985 0 0);
   --muted: oklch(0.269 0 0);
@@ -130,7 +161,7 @@ body.dark {
   --destructive: oklch(0.704 0.191 22.216);
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
+  --ring: var(--brand);
   --chart-1: oklch(0.488 0.243 264.376);
   --chart-2: oklch(0.696 0.17 162.48);
   --chart-3: oklch(0.769 0.188 70.08);
@@ -159,12 +190,68 @@ body.dark {
     @apply max-w-2xl select-none;
   }
   .icon {
-    @apply text-xl cursor-pointer hover:text-gray-500 transition-all;
+    @apply text-xl cursor-pointer hover:text-brand transition-all;
   }
   .scroll-item {
     @apply size-4;
   }
   .scroll-button {
-    @apply rounded-full border p-3 bg-background hover:bg-secondary fixed bottom-5 right-5 animate-bounce z-40;
+    @apply rounded-full border border-border p-3 bg-background text-foreground hover:bg-brand hover:text-primary-foreground fixed bottom-5 right-5 z-40 transition-colors;
+  }
+  .gradient-animated,
+  .text-gradient-animated,
+  .gradient-hero,
+  .text-gradient-hero {
+    background-image: linear-gradient(90deg, var(--brand), var(--brand-3), var(--brand-2), var(--brand));
+    background-size: 300% 100%;
+    animation: gradient-pan 8s linear infinite;
+  }
+  .gradient-hero,
+  .text-gradient-hero {
+    background-image: linear-gradient(90deg, var(--hero), var(--hero-2), var(--hero-3), var(--hero));
+  }
+  .text-gradient-animated,
+  .text-gradient-hero {
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+}
+
+@keyframes gradient-pan {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 300% 50%;
+  }
+}
+
+.marquee {
+  mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
+}
+.marquee-track {
+  animation: marquee 40s linear infinite;
+}
+.marquee-track[data-reverse="true"] {
+  animation-direction: reverse;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gradient-animated,
+  .text-gradient-animated,
+  .gradient-hero,
+  .text-gradient-hero,
+  .marquee-track {
+    animation: none;
   }
 }

@@ -3,5 +3,22 @@ import { ITypeWritter } from "./ITypeWritter";
 import { INavItems } from "./INavItems";
 import { ISidebar } from "./ISidebar";
 import { IHeader } from "./IHeader";
+import { IProject, IProjectImage, IProjectTechnology, ProjectCategory, ProjectVisual } from "./IProject";
+import { ISkill, ISkillArea, ISkillGroup } from "./ISkill";
 
-export type { IThemeContext, Theme, ISidebar, ITypeWritter, IHeader, INavItems };
+export type {
+  IThemeContext,
+  Theme,
+  ISidebar,
+  ITypeWritter,
+  IHeader,
+  INavItems,
+  IProject,
+  IProjectImage,
+  IProjectTechnology,
+  ProjectCategory,
+  ProjectVisual,
+  ISkill,
+  ISkillArea,
+  ISkillGroup,
+};

@@ -1,122 +1,120 @@
-import { motion } from "framer-motion";
-import { useState } from "react";
-import { projects } from "../data";
+import { useCallback, useState } from "react";
+import { AnimatePresence, LayoutGroup, motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { projects } from "../data";
+import { IProject, ProjectCategory } from "../interfaces";
+import ProjectCard from "../components/projects/ProjectCard";
+import ProjectModal from "../components/projects/ProjectModal";
+
+type Filter = "all" | ProjectCategory;
+
+const filters: Filter[] = ["all", "web", "mobile", "backend"];
+
+const headerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.12 } },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 20 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.5, ease: "easeOut" } },
+};
 
 const Projects = () => {
   const { t } = useTranslation();
-  const [isVisibleId, setIsVisibleId] = useState<string | null>(null);
+  const [filter, setFilter] = useState<Filter>("all");
+  const [selected, setSelected] = useState<IProject | null>(null);
+  const closeModal = useCallback(() => setSelected(null), []);
 
-  const containerVariants = {
-    hidden: {},
-    show: {
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.1,
-      },
-    },
-  };
+  const visible = projects.filter((project) => filter === "all" || project.category === filter);
+  const featured = visible.filter((project) => project.featured);
+  const others = visible.filter((project) => !project.featured);
 
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    show: { opacity: 1, y: 0, transition: { duration: 0.4, ease: "easeOut" } },
-  };
+  const count = (value: Filter) =>
+    value === "all" ? projects.length : projects.filter((project) => project.category === value).length;
 
   return (
-    <motion.section
-      id="projects"
-      variants={containerVariants}
-      className="flex flex-col gap-10 justify-center w-full pt-72"
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.2 }}
-    >
-      <div>
-        <motion.h1
-          className="flex items-center gap-2 text-2xl md:text-4xl font-bold mb-5"
-          variants={itemVariants}
-        >
-          <p>{t('projects_title_recent')}</p>
-          <span className="text-primary">{t('projects_title_work')}</span>
-        </motion.h1>
-        <motion.p className="text-sm md:text-lg mb-5 text-primary" variants={itemVariants}>
-          {t('projects_intro')}
-        </motion.p>
-      </div>
-
+    <section id="projects" className="flex w-full flex-col gap-10 pt-32 xl:pt-40">
       <motion.div
-        className="grid grid-rows-1 xl:grid-cols-1 items-center gap-7 justify-center"
-        variants={containerVariants}
+        className="flex flex-col gap-6"
+        variants={headerVariants}
+        initial="hidden"
+        whileInView="show"
+        viewport={{ once: true, amount: 0.3 }}
       >
-        {projects.map((project, index) => {
-          const title = t(project.titleKey) as string;
-          const [firstWord, secondWord] = title.split(' ');
+        <motion.span
+          variants={itemVariants}
+          className="w-fit font-mono text-xs uppercase tracking-[0.3em] text-brand"
+        >
+          02 · {t("projects_eyebrow")}
+        </motion.span>
+        <motion.h1 variants={itemVariants} className="flex flex-wrap items-center gap-2 text-3xl font-bold md:text-5xl">
+          <span>{t("projects_title_recent")}</span>
+          <span className="text-gradient-animated">{t("projects_title_work")}</span>
+        </motion.h1>
+        <motion.p variants={itemVariants} className="max-w-2xl text-sm text-muted-foreground md:text-lg">
+          {t("projects_intro")}
+        </motion.p>
 
-          return (
-            <motion.div
-              key={index}
-              className="flex flex-col xl:flex-row gap-10 border rounded-xl p-10 items-center hover:bg-gray-500/20 cursor-pointer"
-              variants={itemVariants}
-            >
-              <motion.div className="flex flex-col gap-5" variants={itemVariants}>
-                <motion.span
-                  className="flex items-center gap-2 text-2xl font-semibold"
-                  variants={itemVariants}
-                >
-                  <p>{firstWord}</p>
-                  <p className="text-primary">{secondWord}</p>
-                </motion.span>
-                <motion.p className="text-sm md:text-md text-primary" variants={itemVariants}>
-                  {t(project.descriptionKey)}
-                </motion.p>
-
-                <motion.div
-                  className="flex items-center gap-4"
-                  variants={containerVariants}
-                >
-                  {project.technologies.map((tech, techIndex) => {
-                    const uniqueId = `${index}-${techIndex}`;
-                    return (
-                      <motion.div
-                        key={uniqueId}
-                        variants={itemVariants}
-                        onHoverStart={() => setIsVisibleId(uniqueId)}
-                        onHoverEnd={() => setIsVisibleId(null)}
-                        className="flex items-center gap-2 cursor-pointer text-gray-500 hover:text-primary"
-                      >
-                        <motion.span className="cursor-pointer">
-                          {tech.icon}
-                        </motion.span>
-                        <motion.p
-                          className="text-sm"
-                          initial={{ opacity: 0, width: 0, overflow: "hidden" }}
-                          animate={
-                            isVisibleId === uniqueId
-                              ? { opacity: 1, width: "auto", overflow: "" }
-                              : { opacity: 0, width: 0, overflow: "hidden" }
-                          }
-                          transition={{ duration: 0.3 }}
-                        >
-                          {tech.name}
-                        </motion.p>
-                      </motion.div>
-                    );
-                  })}
-                </motion.div>
-              </motion.div>
-
-              <motion.img
-                src={project.image}
-                alt={title}
-                className="size-120 h-auto rounded-md"
-                variants={itemVariants}
-                initial={{ scale: 1 }}
-              />
-            </motion.div>
-          );
-        })}
+        <motion.div variants={itemVariants}>
+          <LayoutGroup id="project-filters">
+            <div className="flex w-fit flex-wrap gap-1 rounded-xl border border-border bg-card/40 p-1 backdrop-blur-sm">
+              {filters.map((value) => {
+                const active = filter === value;
+                return (
+                  <button
+                    key={value}
+                    type="button"
+                    onClick={() => setFilter(value)}
+                    className={`relative rounded-lg px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+                      active ? "text-primary-foreground" : "text-muted-foreground hover:text-brand"
+                    }`}
+                  >
+                    {active && (
+                      <motion.span
+                        layoutId="project-filter-pill"
+                        className="absolute inset-0 rounded-lg bg-linear-135 from-brand via-brand-2 to-brand-3"
+                        transition={{ type: "spring", stiffness: 380, damping: 30 }}
+                      />
+                    )}
+                    <span className="relative flex items-center gap-1.5">
+                      {t(`projects_filter_${value}`)}
+                      <span className={`text-xs ${active ? "opacity-80" : "opacity-50"}`}>{count(value)}</span>
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </LayoutGroup>
+        </motion.div>
       </motion.div>
-    </motion.section>
+
+      <LayoutGroup id="project-cards">
+        <motion.div layout className="flex flex-col gap-6">
+          <AnimatePresence mode="popLayout">
+            {featured.map((project, index) => (
+              <ProjectCard
+                key={project.id}
+                project={project}
+                featured
+                reversed={index % 2 === 1}
+                onOpen={setSelected}
+              />
+            ))}
+          </AnimatePresence>
+
+          <motion.div layout className="grid gap-6 md:grid-cols-2">
+            <AnimatePresence mode="popLayout">
+              {others.map((project) => (
+                <ProjectCard key={project.id} project={project} onOpen={setSelected} />
+              ))}
+            </AnimatePresence>
+          </motion.div>
+        </motion.div>
+      </LayoutGroup>
+
+      <ProjectModal project={selected} onClose={closeModal} />
+    </section>
   );
 };
 

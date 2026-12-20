@@ -6,24 +6,12 @@ import Home from "./pages/Home";
 import Projects from "./pages/Projects";
 import Skills from "./pages/Skills";
 import Contact from "./pages/Contact";
-import { useTranslation } from "react-i18next";
+import SectionNavigationProvider from "./contexts/SectionNavigationContext";
 
 const App = () => {
   const { theme } = useTheme();
-  const { i18n } = useTranslation();
   const [activeSection, setActiveSection] = useState<string>("home");
   const [isOpen, setIsOpen] = useState(false);
-
-  const locale = navigator.language || "pt";
-
-  useEffect(() => {
-    const langCode = locale.split("-")[0];
-    if (["pt", "en", "es"].includes(langCode)) {
-      i18n.changeLanguage(langCode);
-    } else {
-      i18n.changeLanguage("pt");
-    }
-  }, []);
 
   useEffect(() => {
     document.body.classList.remove("dark", "light");
@@ -37,7 +25,7 @@ const App = () => {
   }, [theme]);
 
   return (
-    <>
+    <SectionNavigationProvider onNavigate={setActiveSection}>
       <Header
         isOpen={isOpen}
         setIsOpen={setIsOpen}
@@ -53,7 +41,7 @@ const App = () => {
         <Scroll section={activeSection} />
         <Footer />
       </Container>
-    </>
+    </SectionNavigationProvider>
   );
 };
 
